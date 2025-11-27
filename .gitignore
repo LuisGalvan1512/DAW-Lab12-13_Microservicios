@@ -1,0 +1,26 @@
+# Node modules (React)
+node_modules/
+frontend-microservices/node_modules/
+
+# Build folders (React)
+frontend-microservices/dist/
+frontend-microservices/build/
+
+# Maven/Gradle (Spring Boot)
+microservicios-app/**/target/
+microservicios-app/**/.gradle/
+microservicios-app/**/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
